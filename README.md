@@ -25,7 +25,6 @@ Install **IMABIRD** from the Plugins directory and enter the key in its connecti
 
 ## Contents
 
-- `.mcp.json`, `mcp.json`: the IMABIRD Agent MCP at `https://www.imabird.productions/agent/mcp`
-- `skills/imabird/SKILL.md`: how to edit a Cut through it
-- `.claude-plugin/`: Claude Code manifest and marketplace
-- `plugin.json`, `.agents/plugins/marketplace.json`: Codex and ChatGPT manifest and marketplace
+- `claude/`: the Claude Code plugin (manifest, `.mcp.json` and skill). `.claude-plugin/marketplace.json` points to it.
+- `plugin.json`, `mcp.json`, `.agents/plugins/marketplace.json`: Codex and ChatGPT manifest, MCP server and marketplace
+- `skills/imabird/SKILL.md`: how to edit a Cut through the IMABIRD Agent MCP. `claude/skills/imabird/SKILL.md` is the same file for Claude Code; change both together.

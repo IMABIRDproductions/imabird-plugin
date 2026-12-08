@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "imabird",
-      "source": ".",
+      "source": "./claude",
       "description": "Edit short-form videos in IMABIRD from your agent."
     }
   ]
